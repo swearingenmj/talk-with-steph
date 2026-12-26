@@ -5,11 +5,11 @@
 // ============================================================
 const SITE_CONFIG = {
   // Your booking link
-  bookingLink: "https://cal.com/steph-straub/45min",
+  bookingLink: "https://cal.com/steph-straub/30min",
   // Your Instagram profile link
-  instagramLink: "https://www.instagram.com/talkwithsteph.co",
+  // instagramLink: "https://www.instagram.com/talkwithsteph.co",
   // Your Instagram handle (shown as text)
-  instagramHandle: "@talkwithsteph.co",
+  // instagramHandle: "@talkwithsteph.co",
   // Your Linktree link (used in footer or wherever you add it)
   linktreeLink: "https://linktr.ee/talkwithsteph",
   // Your newsletter signup link
